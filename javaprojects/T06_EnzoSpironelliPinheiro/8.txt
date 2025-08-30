@@ -1,0 +1,10 @@
+A saída do código apresentado será: 
+a==b false
+b==a false
+c==b true
+b==c true
+a==c false
+c==a false
+hashcode a=312714112
+hashcode b=692404036
+hashcode c=692404036

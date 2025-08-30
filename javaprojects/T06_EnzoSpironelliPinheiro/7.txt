@@ -1,0 +1,7 @@
+O método Clone serve para criar uma cópia do objeto, ou seja, copia os valores dos atributos desse objeto. Para usar esse método, a classe deve ter implementada a interface Cloneable.
+
+O método equals(Object obj) compara dois objetos para ver se são iguais, ou seja, checa se os dois objetos são o mesmo na memória.
+
+O método toString() serve para transformar seu objeto em texto.
+
+O método hashCode() gera um número hash para seu objeto.

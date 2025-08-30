@@ -1,0 +1,13 @@
+A) A superclasse da classe Integer no Java é a classe number.
+
+B) A classe integer implementa duas interfaces, sendo elas "Serializable" e "Comparable<Integer>", que são usadas para comparar, ordenar, e salvar objetos Integer.
+
+C) As classes que são filhas da superclasse Integer são: AtomicInteger, AtomicLong, BigDecimal, BigInteger, Byte, Double, DoubleAccumulator, DoubleAdder, Float, Integer, Long, LongAccumulator, LongAdder, Short.
+
+D) 3 classes que implementam a mesma interface de Integer são: String, Double e Long.
+
+E) Sim, a classe Integer tem sobrecarga de construtores e sobrecarga de métodos. Isso acontece porque métodos e construtores têm o mesmo nome, mas diferentes tipos de parâmetros.
+
+F) Dois exemplos de métodos estáticos na classe Integer são: 'static int hashCode(int value)' que é usado para retornar um código hash para um valor inteiro, e o 'static int sum(int a, int b)', que soma dois valores inteiros.
+
+G) Os métodos do objeto Integer que são herdados de superclasses são: clone, finalize, getClass, notify, notifyAll, wait, wait, wait.

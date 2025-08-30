@@ -1,0 +1,11 @@
+public class UsaRetangulo {
+    public static void main(String[] args) {
+        Retangulo meuRetangulo;
+        meuRetangulo.altura = 40;
+        meuRetangulo.largura = 50;
+        System.out.println("A area do meu retângulo é = " +
+        meuRetangulo.area());
+}
+
+O que está de errado nesse código é que o objeto retângulo não foi instanciado.
+

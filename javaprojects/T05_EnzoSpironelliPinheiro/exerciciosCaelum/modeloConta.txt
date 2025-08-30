@@ -1,0 +1,12 @@
+Uma conta de banco:
+
+Atributos:
+nome do titular: String;
+numero: int;
+saldo: double;
+data abertura: string;
+
+Métodos:
+Sacar
+Depositar
+Calcular rendimento
